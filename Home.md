@@ -1,7 +1,8 @@
 Welcome to the TWRP_OFOX_PBRP_SHRP_Recovery_Builder wiki!
 
-Here are the flag descriptions (old and removed flags are also present, should be tagged as deprecated)
+Here are the flags for which descriptions should be added (old and removed flags are also present, should be tagged as deprecated)
 
+```
 TW_OEM_BUILD    # Makes build oem friendly (Disables mtp, /sdcard repartitioning, use toybox)
 TW_ALWAYS_RMRF  # Removed/deprecated.
 TW_NEW_ION_HEAP # Deprecated,
@@ -9,8 +10,8 @@ TW_NEW_ION_HEAP # Deprecated,
 
 # Not commented on
 
-ifdef TW_HAS_MTP
-ifndef TW_OEM_BUILD
+TW_HAS_MTP
+TW_OEM_BUILD
 TW_ACTION_BUSY
 TW_ADDITIONAL_APEX_FILES
 TW_ALLOW_PARTITION_SDCARD
@@ -240,3 +241,4 @@ TW_ZIP_INTERNAL_VAR
 TW_ZIP_LOCATION_VAR
 TW_ZIP_QUEUE_COUNT 
 TW_NEW_ION_HEAP
+```
