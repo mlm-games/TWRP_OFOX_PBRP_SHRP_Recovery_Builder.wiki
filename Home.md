@@ -1,6 +1,10 @@
 Welcome to the TWRP_OFOX_PBRP_SHRP_Recovery_Builder wiki!
 
-Here are the flags for which descriptions should be added (old and removed flags are also present, should be tagged as deprecated)
+Flags to reduce size of image
+
+
+
+Here are the BoardConfig flags for which descriptions should be added (old and removed flags are also present, should be tagged as deprecated, originally updated as of Sep-20-2024) 
 
 ```
 TW_OEM_BUILD    # Makes build oem friendly (Disables mtp, /sdcard repartitioning, use toybox)
