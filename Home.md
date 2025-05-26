@@ -1,6 +1,6 @@
 Welcome to the TWRP_OFOX_PBRP_SHRP_Recovery_Builder wiki!
 
-Flags to reduce size of image
+Flags to reduce size of image (needs better formatting)
 
 
 
